@@ -1,0 +1,16 @@
+{
+    "sqltools.connections": [
+        {
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 26257,
+            "driver": "CockroachDB",
+            "name": "docker",
+            "group": "dev",
+            "database": "dynamic",
+            "username": "root",
+            "password": "aksuiap"
+        }
+    ]
+}
